@@ -1,7 +1,7 @@
 /// A package to decorate your text easily.
 library decorated_text;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A Widget to decorate your text.
 ///

@@ -5,10 +5,11 @@ homepage: https://twitter.com/agajo_tech
 repository: https://github.com/agajo/decorated_text
 
 environment:
-  sdk: ">=2.12.0 <4.0.0"
-  flutter: ">=1.17.0"
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
 
 dependencies:
+  material_ui: ^1.0.0
   flutter:
     sdk: flutter
 
